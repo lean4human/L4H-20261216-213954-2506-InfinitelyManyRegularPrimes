@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-213954-2506-InfinitelyManyRegularPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d82104ce72426aa23049e9734c1e49df95fcd4bd73c6c12ffbe36e2cdc82ebff",
+      "source": {
+        "revision": "9c8583393c5d32f3d5278a476cbe654e6e02d68b",
+        "path": "README.md",
+        "sha256": "d54fef4106ca78a913cc89a86627335f7747ef880168e22100879b369a8c96a8",
+        "authors": [
+          "William Hart",
+          "David Harvey",
+          "Wilson Ong"
+        ],
+        "locator": "Section 1, paragraph immediately before Table 3, last sentence. ArXiv v1 printed p. 3 and PDF p. 3, HTML anchor S1.p6.",
+        "prior_credit": "Hart, Harvey and Ong are the authors of the fixed published-work restatement. The first proposer and proposal date remain unverified. The source year is the year of the fixed arXiv text. Kummer supplies the class-number notion of regularity. Jensen’s theorem concerns the infinitude of irregular primes. The proportion heuristic is commonly attributed to Lehmer and Siegel in the cited restatement."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each odd prime $p$, let $K_p=\\mathbb{Q}(\\zeta_p)$, where $\\zeta_p$ is a primitive $p$th root of unity. Let $h_p=\\lvert\\operatorname{Cl}(\\mathcal{O}_{K_p})\\rvert$ be the order of the ideal class group of the ring of integers of $K_p$. In Kummer’s class-number definition, $p$ is regular if $p\\nmid h_p$. Are there infinitely many regular odd primes?\n\nJensen proved that there are infinitely many irregular primes, for which $p\\mid h_p$. The stronger proportion heuristic predicts that the proportion of primes up to $x$ that are regular tends to $e^{-1/2}$ as $x\\to\\infty$. This problem asks for infinitude.",
+          "title": "Are There Infinitely Many Regular Primes?",
+          "value": "The formal target states infinitude for the odd primes that do not divide the ideal class number of their full cyclotomic fields. It fixes the exact set for a proof of infinitude or a proof of finiteness."
+        },
+        "zh": {
+          "statement": "对每个奇素数 $p$，设 $K_p=\\mathbb{Q}(\\zeta_p)$，其中 $\\zeta_p$ 是一个本原 $p$ 次单位根。令 $h_p=\\lvert\\operatorname{Cl}(\\mathcal{O}_{K_p})\\rvert$ 为 $K_p$ 的整数环的理想类群的阶。按库默尔的类数定义，若 $p\\nmid h_p$，则称 $p$ 为正则素数。正则奇素数是否有无穷多个？\n\n延森证明了不正则素数有无穷多个，这些素数满足 $p\\mid h_p$。更强的比例启发式预言，当 $x\\to\\infty$ 时，不超过 $x$ 的素数中正则素数的比例趋于 $e^{-1/2}$。本题只问无穷性。",
+          "title": "正则素数是否有无穷多个？",
+          "value": "形式目标精确指定了不整除对应整个分圆域理想类数的奇素数集合，可据此核验该集合无穷或有限的证明。"
+        }
+      }
+    }
+  }
 }
